@@ -219,6 +219,65 @@
           "remaining_cats": 0
         }
       ]
+    },
+    {
+      "updated_at": "2026-12-29T21:00:00Z",
+      "data": [
+        {
+          "target": 1,
+          "ranking": 1,
+          "progress": 100,
+          "remaining_cats": 0
+        },
+        {
+          "target": 2,
+          "ranking": 2,
+          "progress": 97,
+          "remaining_cats": 0
+        },
+        {
+          "target": 3,
+          "ranking": 3,
+          "progress": 91,
+          "remaining_cats": 0
+        },
+        {
+          "target": 5,
+          "ranking": 5,
+          "progress": 84,
+          "remaining_cats": 0
+        },
+        {
+          "target": 15,
+          "ranking": 15,
+          "progress": 65,
+          "remaining_cats": 0
+        },
+        {
+          "target": 25,
+          "ranking": 25,
+          "progress": 52,
+          "remaining_cats": 0
+        },
+        {
+          "target": 35,
+          "ranking": 34,
+          "progress": 43,
+          "remaining_cats": 0
+        },
+        {
+          "target": 50,
+          "ranking": 50,
+          "progress": 31,
+          "remaining_cats": 0
+        },
+        {
+          "target": 75,
+          "ranking": 74,
+          "progress": 15,
+          "remaining_cats": 0
+        }
+      ]
     }
   ]
 }
