@@ -3,65 +3,6 @@
   "event": "90014",
   "snapshots": [
     {
-      "updated_at": "2026-12-29T04:00:00Z",
-      "data": [
-        {
-          "target": 1,
-          "ranking": 1,
-          "progress": 100,
-          "remaining_cats": 0
-        },
-        {
-          "target": 2,
-          "ranking": 2,
-          "progress": 96,
-          "remaining_cats": 0
-        },
-        {
-          "target": 3,
-          "ranking": 3,
-          "progress": 91,
-          "remaining_cats": 0
-        },
-        {
-          "target": 5,
-          "ranking": 5,
-          "progress": 83,
-          "remaining_cats": 0
-        },
-        {
-          "target": 15,
-          "ranking": 15,
-          "progress": 64,
-          "remaining_cats": 0
-        },
-        {
-          "target": 25,
-          "ranking": 25,
-          "progress": 51,
-          "remaining_cats": 0
-        },
-        {
-          "target": 35,
-          "ranking": 35,
-          "progress": 42,
-          "remaining_cats": 0
-        },
-        {
-          "target": 50,
-          "ranking": 49,
-          "progress": 31,
-          "remaining_cats": 0
-        },
-        {
-          "target": 75,
-          "ranking": 74,
-          "progress": 15,
-          "remaining_cats": 0
-        }
-      ]
-    },
-    {
       "updated_at": "2026-12-29T09:00:00Z",
       "data": [
         {
@@ -564,6 +505,65 @@
           "target": 15,
           "ranking": 15,
           "progress": 67,
+          "remaining_cats": 0
+        },
+        {
+          "target": 25,
+          "ranking": 25,
+          "progress": 54,
+          "remaining_cats": 0
+        },
+        {
+          "target": 35,
+          "ranking": 35,
+          "progress": 44,
+          "remaining_cats": 0
+        },
+        {
+          "target": 50,
+          "ranking": 50,
+          "progress": 32,
+          "remaining_cats": 0
+        },
+        {
+          "target": 75,
+          "ranking": 75,
+          "progress": 15,
+          "remaining_cats": 0
+        }
+      ]
+    },
+    {
+      "updated_at": "2026-12-31T23:00:00Z",
+      "data": [
+        {
+          "target": 1,
+          "ranking": 1,
+          "progress": 100,
+          "remaining_cats": 0
+        },
+        {
+          "target": 2,
+          "ranking": 2,
+          "progress": 97,
+          "remaining_cats": 0
+        },
+        {
+          "target": 3,
+          "ranking": 3,
+          "progress": 91,
+          "remaining_cats": 0
+        },
+        {
+          "target": 5,
+          "ranking": 5,
+          "progress": 85,
+          "remaining_cats": 0
+        },
+        {
+          "target": 15,
+          "ranking": 15,
+          "progress": 66,
           "remaining_cats": 0
         },
         {
